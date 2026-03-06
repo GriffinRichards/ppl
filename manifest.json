@@ -1,0 +1,12 @@
+[
+    {
+        "title": "My Plugin",
+        "description": "Adds a cool feature",
+        "details": "Optional, link to script's README/wiki/etc.",
+        "authors": "My Name, My Friend's Name",
+        "installation": [
+            {
+            }
+        ]
+    }
+]
