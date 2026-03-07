@@ -8,5 +8,30 @@
             {
             }
         ]
+    },
+    {
+        "title": "My Next Plugin",
+        "description": "Improves some existing feature",
+        "installation": [
+            {
+            }
+        ]
+    },
+    {
+        "title": "A plugin whose title is a bit longer",
+        "description": "And whose description is also on the lengthier side.",
+        "installation": [
+            {
+            }
+        ]
+    },
+    {
+        "title": "Hidden Plugin",
+        "description": "This plugin will only be displayed on debug builds of Porymap.",
+        "debug": true,
+        "installation": [
+            {
+            }
+        ]
     }
 ]
